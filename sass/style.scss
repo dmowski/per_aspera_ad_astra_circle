@@ -1,34 +1,156 @@
-@import "compass/reset";
-
-@font-face {
-    font-family: 'BlackadderITCRegular';
-    src: url('../f/itcblkad.eot');
-    src: url('../f/itcblkad.eot') format('embedded-opentype'),
-    url('../f/itcblkad.woff') format('woff'),
-    url('../f/itcblkad.ttf') format('truetype'),
-    url('../f/itcblkad.svg#BlackadderITCRegular') format('svg');
+// compass/reset inlined
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font: inherit;
+  font-size: 100%;
+  vertical-align: baseline;
+}
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+body {
+  line-height: 1;
+}
+ol,
+ul {
+  list-style: none;
+}
+blockquote,
+q {
+  quotes: none;
+}
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: "";
+  content: none;
+}
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
 }
 
-
 @font-face {
-    font-family: 'IntroRegular';
-    src: url('../f/intro/intro.eot');
-    src: url('../f/intro/intro.eot') format('embedded-opentype'),
-    url('../f/intro/intro.woff') format('woff'),
-    url('../f/intro/intro.ttf') format('truetype'),
-    url('../f/intro/intro.svg#IntroRegular') format('svg');
+  font-family: "BlackadderITCRegular";
+  src: url("../f/itcblkad.eot");
+  src:
+    url("../f/itcblkad.eot") format("embedded-opentype"),
+    url("../f/itcblkad.woff") format("woff"),
+    url("../f/itcblkad.ttf") format("truetype"),
+    url("../f/itcblkad.svg#BlackadderITCRegular") format("svg");
 }
 
-
+@font-face {
+  font-family: "IntroRegular";
+  src: url("../f/intro/intro.eot");
+  src:
+    url("../f/intro/intro.eot") format("embedded-opentype"),
+    url("../f/intro/intro.woff") format("woff"),
+    url("../f/intro/intro.ttf") format("truetype"),
+    url("../f/intro/intro.svg#IntroRegular") format("svg");
+}
 
 body {
-    overflow: hidden;
-    padding: 0px;
-    margin: 0px;
-    width: 100%;
-    height: 100%;
-    background-color: black;
-    /*-webkit-animation: wat 5s 1 linear;
+  overflow: hidden;
+  padding: 0px;
+  margin: 0px;
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  /*-webkit-animation: wat 5s 1 linear;
    	animation: wat 5s 1 linear;
 
 	background: -moz-linear-gradient(60deg,  #0a1940 40%,#381114);
@@ -38,247 +160,219 @@ body {
     background: linear-gradient(60deg,  #0a1940 40%,#381114);*/
 }
 
-
-
-
-
-
 #animate {
-    width: 700px;
-    overflow: hidden;
-    margin: 0 auto;
-    margin-top: 10px;
-    margin-bottom: 220px;
-            transition: all 1s ease;
-    -webkit-transition: all 1s ease;
-    -webkit-animation: myfirst 200s infinite linear;
-            animation: myfirst 200s infinite linear;
+  width: 700px;
+  overflow: hidden;
+  margin: 0 auto;
+  margin-top: 10px;
+  margin-bottom: 220px;
+  transition: all 1s ease;
+  -webkit-transition: all 1s ease;
+  -webkit-animation: myfirst 200s infinite linear;
+  animation: myfirst 200s infinite linear;
 }
-
-
 
 @-webkit-keyframes myfirst {
-    from {
-           -moz-transform: rotate(0deg);
-            -ms-transform: rotate(0deg);
-        -webkit-transform: rotate(0deg);
-             -o-transform: rotate(0deg);
-                transform: rotate(0deg);
-    }
-    to {
-           -moz-transform: rotate(360deg);
-            -ms-transform: rotate(360deg);
-        -webkit-transform: rotate(360deg);
-             -o-transform: rotate(360deg);
-                transform: rotate(360deg);
-    }
+  from {
+    -moz-transform: rotate(0deg);
+    -ms-transform: rotate(0deg);
+    -webkit-transform: rotate(0deg);
+    -o-transform: rotate(0deg);
+    transform: rotate(0deg);
+  }
+  to {
+    -moz-transform: rotate(360deg);
+    -ms-transform: rotate(360deg);
+    -webkit-transform: rotate(360deg);
+    -o-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
 }
 
-
 @keyframes myfirst {
-    from {
-           -moz-transform: rotate(0deg);
-            -ms-transform: rotate(0deg);
-        -webkit-transform: rotate(0deg);
-             -o-transform: rotate(0deg);
-                transform: rotate(0deg);
-    }
-    to {
-           -moz-transform: rotate(360deg);
-            -ms-transform: rotate(360deg);
-        -webkit-transform: rotate(360deg);
-             -o-transform: rotate(360deg);
-                transform: rotate(360deg);
-    }
+  from {
+    -moz-transform: rotate(0deg);
+    -ms-transform: rotate(0deg);
+    -webkit-transform: rotate(0deg);
+    -o-transform: rotate(0deg);
+    transform: rotate(0deg);
+  }
+  to {
+    -moz-transform: rotate(360deg);
+    -ms-transform: rotate(360deg);
+    -webkit-transform: rotate(360deg);
+    -o-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
 }
 
 polygon {
-            transition: all 0.3s ease;
-    -webkit-transition: all 0.3s ease;
-    fill-opacity: 0.02;
-    stroke-opacity: 0.5;
+  transition: all 0.3s ease;
+  -webkit-transition: all 0.3s ease;
+  fill-opacity: 0.02;
+  stroke-opacity: 0.5;
+  pointer-events: all;
 }
 
-
-
+polygon:hover {
+  fill-opacity: 0.3;
+}
 
 @-webkit-keyframes wat {
-    from {
-        opacity: 0;
-    }
-    to {
-        opacity: 1;
-    }
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
 }
-
 
 @keyframes wat {
-    from {
-        opacity: 0;
-    }
-    to {
-        opacity: 1;
-    }
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
 }
 
-
-
-
-
 #bac {
-    width: 100%;
-    height: 100%;
-    position: absolute;
-    left: 0px;
-    top: 0px;
-    z-index: -1;
-    opacity: 1;
-    -webkit-animation: wat 10s 1 linear;
-            animation: wat 10s 1 linear;
-    background:    -moz-linear-gradient(60deg,  #061230 40%,#381114);
-    background: -webkit-linear-gradient(60deg,  #061230 40%,#381114);
-    background:      -o-linear-gradient(60deg,  #061230 40%,#381114);
-    background:     -ms-linear-gradient(60deg,  #061230 40%,#381114);
-    background:         linear-gradient(60deg,  #061230 40%,#381114);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  z-index: -1;
+  opacity: 1;
+  -webkit-animation: wat 10s 1 linear;
+  animation: wat 10s 1 linear;
+  background: -moz-linear-gradient(60deg, #061230 40%, #381114);
+  background: -webkit-linear-gradient(60deg, #061230 40%, #381114);
+  background: -o-linear-gradient(60deg, #061230 40%, #381114);
+  background: -ms-linear-gradient(60deg, #061230 40%, #381114);
+  background: linear-gradient(60deg, #061230 40%, #381114);
 }
 
 #text {
-    pointer-events: none !important;
-    width: 100%;
-    height: 100%;
-    position: absolute;
-    left: 0px;
-    top: 0px;
-    z-index: 1;
+  pointer-events: none !important;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  z-index: 1;
 }
-
-
-
 
 #text h1 {
-    color: rgba(255,255,255,0.8);
-    font: 48px/36px "BlackadderITCRegular";
-    width: 350px;
-    text-align: center;
-    margin: 320px auto;
-    padding: 0 0 20px 0;
-    display: block;
-    border-bottom: 1px solid rgba(255,255,255,0.8);
+  color: rgba(255, 255, 255, 0.8);
+  font: 48px/36px "BlackadderITCRegular";
+  width: 400px;
+  text-align: center;
+  margin: 320px auto;
+  padding: 0 0 20px 0;
+  display: block;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.8);
 }
-
-
-
-
 
 @-webkit-keyframes hed {
-    0% {
-        opacity: 0;
-    }
-    95% {
-        opacity: 0;
-    }
-    100% {
-        opacity: 1;
-    }
+  0% {
+    opacity: 0;
+  }
+  95% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
 }
-
 
 @keyframes hed {
-    0% {
-        opacity: 0;
-    }
-    95% {
-        opacity: 0;
-    }
-    100% {
-        opacity: 1;
-    }
+  0% {
+    opacity: 0;
+  }
+  95% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
 }
-
-
 
 header {
-    -webkit-animation: hed 12s 1 linear;
-            animation: hed 12s 1 linear;
-    display: block;
-    position: absolute;
-    left: 20px;
-    top: 20px;
-    width: 200px;
-    height: 55px;
-    color: white;
-    padding: 0px;
-            transition: all 0.7s ease;
-    -webkit-transition: all 0.7s ease;
-    overflow: hidden;
-    opacity: 0.7;
+  -webkit-animation: hed 12s 1 linear;
+  animation: hed 12s 1 linear;
+  display: block;
+  position: absolute;
+  left: 20px;
+  top: 20px;
+  width: 200px;
+  height: 55px;
+  color: white;
+  padding: 0px;
+  transition: all 0.7s ease;
+  -webkit-transition: all 0.7s ease;
+  overflow: hidden;
+  opacity: 0.7;
 }
 
-
-
-
-
-
 header p {
-    font: 25px "IntroRegular";
-    color: white;
-    padding: 0px;
-    margin: 0px;
+  font: 25px "IntroRegular";
+  color: white;
+  padding: 0px;
+  margin: 0px;
 }
 
 header span {
-    font: 16px "IntroRegular";
-    color: #dcb77c;
-    padding: 0px;
-    margin: 0px;
+  font: 16px "IntroRegular";
+  color: #dcb77c;
+  padding: 0px;
+  margin: 0px;
 }
 
-
-
 footer {
-    -webkit-animation: hed 12s 1 linear;
-            animation: hed 12s 1 linear;
-    display: block;
-    position: absolute;
-    right: 20px;
-    bottom: 20px;
-    border: 1px solid rgba(255,255,255,0.1);
-    width: 200px;
-    height: 25px;
-    color: white;
-    padding: 10px 15px 5px 15px;
-            transition: all 0.7s ease;
-    -webkit-transition: all 0.7s ease;
-    overflow: hidden;
-    opacity: 0.7;
+  -webkit-animation: hed 12s 1 linear;
+  animation: hed 12s 1 linear;
+  display: block;
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  width: 200px;
+  height: 25px;
+  color: white;
+  padding: 10px 15px 5px 15px;
+  transition: all 0.7s ease;
+  -webkit-transition: all 0.7s ease;
+  overflow: hidden;
+  opacity: 0.7;
 }
 
 footer:hover,
 header:hover {
-    opacity: 1;
-    cursor: default;
+  opacity: 1;
+  cursor: default;
 }
 
-
-
 footer:hover {
-    border: 1px solid rgba(255,255,255,1);
-    height: 60px;
+  border: 1px solid rgba(255, 255, 255, 1);
+  height: 60px;
 }
 
 footer p {
-    padding: 0px 0px 10px 0px;
-    margin: 0px;
-    text-align: center;
+  padding: 0px 0px 10px 0px;
+  margin: 0px;
+  text-align: center;
 }
 
 footer a {
-    font: 18px "Segoe UI Light","Segoe UI";
-    color: white;
-    text-decoration: none;
-    text-align: center;
-    width: 100%;
-    display: block;
-    padding: 0px;
-    margin: 0px;
+  font:
+    18px "Segoe UI Light",
+    "Segoe UI";
+  color: white;
+  text-decoration: none;
+  text-align: center;
+  width: 100%;
+  display: block;
+  padding: 0px;
+  margin: 0px;
 }

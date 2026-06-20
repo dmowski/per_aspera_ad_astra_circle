@@ -1,16 +1,84 @@
-html, body, div, span, applet, object, iframe,
-h1, h2, h3, h4, h5, h6, p, blockquote, pre,
-a, abbr, acronym, address, big, cite, code,
-del, dfn, em, img, ins, kbd, q, s, samp,
-small, strike, strong, sub, sup, tt, var,
-b, u, i, center,
-dl, dt, dd, ol, ul, li,
-fieldset, form, label, legend,
-table, caption, tbody, tfoot, thead, tr, th, td,
-article, aside, canvas, details, embed,
-figure, figcaption, footer, header, hgroup,
-menu, nav, output, ruby, section, summary,
-time, mark, audio, video {
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
   margin: 0;
   padding: 0;
   border: 0;
@@ -19,12 +87,40 @@ time, mark, audio, video {
   vertical-align: baseline;
 }
 
-html {
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+
+body {
   line-height: 1;
 }
 
-ol, ul {
+ol,
+ul {
   list-style: none;
+}
+
+blockquote,
+q {
+  quotes: none;
+}
+
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: "";
+  content: none;
 }
 
 table {
@@ -32,37 +128,23 @@ table {
   border-spacing: 0;
 }
 
-caption, th, td {
-  text-align: left;
-  font-weight: normal;
-  vertical-align: middle;
-}
-
-q, blockquote {
-  quotes: none;
-}
-q:before, q:after, blockquote:before, blockquote:after {
-  content: "";
-  content: none;
-}
-
-a img {
-  border: none;
-}
-
-article, aside, details, figcaption, figure, footer, header, hgroup, main, menu, nav, section, summary {
-  display: block;
-}
-
 @font-face {
-  font-family: 'BlackadderITCRegular';
+  font-family: "BlackadderITCRegular";
   src: url("../f/itcblkad.eot");
-  src: url("../f/itcblkad.eot") format("embedded-opentype"), url("../f/itcblkad.woff") format("woff"), url("../f/itcblkad.ttf") format("truetype"), url("../f/itcblkad.svg#BlackadderITCRegular") format("svg");
+  src:
+    url("../f/itcblkad.eot") format("embedded-opentype"),
+    url("../f/itcblkad.woff") format("woff"),
+    url("../f/itcblkad.ttf") format("truetype"),
+    url("../f/itcblkad.svg#BlackadderITCRegular") format("svg");
 }
 @font-face {
-  font-family: 'IntroRegular';
+  font-family: "IntroRegular";
   src: url("../f/intro/intro.eot");
-  src: url("../f/intro/intro.eot") format("embedded-opentype"), url("../f/intro/intro.woff") format("woff"), url("../f/intro/intro.ttf") format("truetype"), url("../f/intro/intro.svg#IntroRegular") format("svg");
+  src:
+    url("../f/intro/intro.eot") format("embedded-opentype"),
+    url("../f/intro/intro.woff") format("woff"),
+    url("../f/intro/intro.ttf") format("truetype"),
+    url("../f/intro/intro.svg#IntroRegular") format("svg");
 }
 body {
   overflow: hidden;
@@ -71,14 +153,14 @@ body {
   width: 100%;
   height: 100%;
   background-color: black;
-  	/*-webkit-animation: wat 5s 1 linear;
-     	animation: wat 5s 1 linear;
-  
-  	background: -moz-linear-gradient(60deg,  #0a1940 40%,#381114);
-      background: -webkit-linear-gradient(60deg,  #0a1940 40%,#381114);
-      background: -o-linear-gradient(60deg,  #0a1940 40%,#381114);
-      background: -ms-linear-gradient(60deg,  #0a1940 40%,#381114);
-      background: linear-gradient(60deg,  #0a1940 40%,#381114);*/
+  /*-webkit-animation: wat 5s 1 linear;
+    	animation: wat 5s 1 linear;
+
+  background: -moz-linear-gradient(60deg,  #0a1940 40%,#381114);
+     background: -webkit-linear-gradient(60deg,  #0a1940 40%,#381114);
+     background: -o-linear-gradient(60deg,  #0a1940 40%,#381114);
+     background: -ms-linear-gradient(60deg,  #0a1940 40%,#381114);
+     background: linear-gradient(60deg,  #0a1940 40%,#381114);*/
 }
 
 #animate {
@@ -101,7 +183,6 @@ body {
     -o-transform: rotate(0deg);
     transform: rotate(0deg);
   }
-
   to {
     -moz-transform: rotate(360deg);
     -ms-transform: rotate(360deg);
@@ -118,7 +199,6 @@ body {
     -o-transform: rotate(0deg);
     transform: rotate(0deg);
   }
-
   to {
     -moz-transform: rotate(360deg);
     -ms-transform: rotate(360deg);
@@ -127,29 +207,22 @@ body {
     transform: rotate(360deg);
   }
 }
-
-
 polygon {
   transition: all 0.3s ease;
   -webkit-transition: all 0.3s ease;
-  fill-opacity: 0.04;
+  fill-opacity: 0.02;
   stroke-opacity: 0.5;
+  pointer-events: all;
 }
-
 
 polygon:hover {
   fill-opacity: 0.3;
 }
 
-
-
-
-
 @-webkit-keyframes wat {
   from {
     opacity: 0;
   }
-
   to {
     opacity: 1;
   }
@@ -158,7 +231,6 @@ polygon:hover {
   from {
     opacity: 0;
   }
-
   to {
     opacity: 1;
   }
@@ -193,7 +265,7 @@ polygon:hover {
 #text h1 {
   color: rgba(255, 255, 255, 0.8);
   font: 48px/36px "BlackadderITCRegular";
-  width: 350px;
+  width: 400px;
   text-align: center;
   margin: 320px auto;
   padding: 0 0 20px 0;
@@ -205,11 +277,9 @@ polygon:hover {
   0% {
     opacity: 0;
   }
-
   95% {
     opacity: 0;
   }
-
   100% {
     opacity: 1;
   }
@@ -218,11 +288,9 @@ polygon:hover {
   0% {
     opacity: 0;
   }
-
   95% {
     opacity: 0;
   }
-
   100% {
     opacity: 1;
   }
@@ -283,7 +351,7 @@ header:hover {
 }
 
 footer:hover {
-  border: 1px solid white;
+  border: 1px solid rgb(255, 255, 255);
   height: 60px;
 }
 
@@ -294,7 +362,9 @@ footer p {
 }
 
 footer a {
-  font: 18px "Segoe UI Light","Segoe UI";
+  font:
+    18px "Segoe UI Light",
+    "Segoe UI";
   color: white;
   text-decoration: none;
   text-align: center;
