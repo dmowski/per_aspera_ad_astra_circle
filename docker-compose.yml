@@ -1,0 +1,6 @@
+services:
+  web:
+    build: .
+    ports:
+      - "4612:80"
+    restart: unless-stopped
